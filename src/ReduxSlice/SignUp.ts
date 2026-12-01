@@ -11,7 +11,6 @@ export interface SignInState {
   number: string;
   email: string;
   password: string;
-  // confirmPassword: string;
   isLoading: boolean;
   error: string | null;
   id?: string;
@@ -23,7 +22,6 @@ const initialState: SignInState = {
   number: "",
   email: "",
   password: "",
-  // confirmPassword: "",
   isLoading: false,
   error: null,
 };
@@ -63,10 +61,7 @@ const SignInSlice = createSlice({
     setPassword(state, action: PayloadAction<string>) {
       state.password = action.payload;
     },
-    // setConfirmPassword(state, action: PayloadAction<string>) {
-    //   state.confirmPassword = action.payload;
-    // },
-
+   
     resetForm(state) {
       Object.assign(state, initialState);
     },
