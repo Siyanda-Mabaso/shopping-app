@@ -27,9 +27,8 @@ const initialState: LoginState = {
   error: null,
 };
 
-/* =========================
-   LOGIN
-========================= */
+  //  LOGIN
+
 
 export const loginThunk = createAsyncThunk(
   "auth/login",
@@ -113,7 +112,7 @@ const loginSlice = createSlice({
         }
       )
 
-      /* LOGIN SUCCESS */
+      // LOGIN SUCCESS
       .addCase(
         loginThunk.fulfilled,
         (state, action) => {
@@ -131,7 +130,7 @@ const loginSlice = createSlice({
         }
       )
 
-      /* LOGIN FAILED */
+      // LOGIN FAILED 
       .addCase(
         loginThunk.rejected,
         (state, action) => {
