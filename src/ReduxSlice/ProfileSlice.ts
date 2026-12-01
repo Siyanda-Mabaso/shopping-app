@@ -21,9 +21,9 @@ const initialState: ProfileState = {
   error: null,
 };
 
-/* =========================
-   UPDATE PROFILE
-========================= */
+
+  // UPDATE PROFILE
+
 
 export const updateProfileThunk =
   createAsyncThunk(
@@ -56,9 +56,9 @@ export const updateProfileThunk =
     }
   );
 
-/* =========================
-   SLICE
-========================= */
+
+   //SLICE
+
 
 const profileSlice =
   createSlice({
